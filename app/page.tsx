@@ -1,16 +1,28 @@
-import Image from "next/image";
+import About from "@/components/sections/About";
+import Contact from "@/components/sections/Contact";
+import Experience from "@/components/sections/Experience";
+import Hero from "@/components/sections/Hero";
+import Projects from "@/components/projects/Projects";
+import Skills from "@/components/sections/Skills";
+import Technologies from "@/components/sections/Technologies";
+import { projects } from "@/content/projects";
+import { getProjectCategories } from "@/lib/projects";
 
 export default function Home() {
+  const projectCategories = getProjectCategories();
+
   return (
-    <div className="">
-      {/* <main className="flex-grow flex flex-col items-center justify-between p-4 sm:p-8 md:p-16 lg:p-24 bg-gray-100">
-        <div className="container mx-auto flex flex-col items-center justify-center space-y-4 sm:space-y-8 md:space-y-16 lg:space-y-24">
-          Your content goes here
-        </div>
-      </main>
-      <footer className="bg-gray-200 p-4">
-        Your footer content
-      </footer> */}
-    </div>
+    <main>
+      <Hero />
+      <About />
+      <Skills />
+      <Experience />
+      <Projects
+        projects={projects}
+        categories={projectCategories}
+      />
+      <Technologies />
+      <Contact />
+    </main>
   );
 }
