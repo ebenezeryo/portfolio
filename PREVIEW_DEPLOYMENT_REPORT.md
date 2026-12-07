@@ -2,16 +2,18 @@
 
 **Report date:** 2026-12-07
 **Release branch:** `release/portfolio-v2`
-**Final branch head:** `ea9176f4`
+**Final branch head:** `264012f`
 **Actual implementation release commit:** `44859d3def493e3e4d7cb2bc79fdae395d71d335`
 
 ## Outgoing commit verification
 
-The branch contains three commits relative to `origin/main`:
+Before the report commits, the implementation branch contained three commits relative to `origin/main`:
 
 - `44859d3 fix: temporarily suppress DOVET external actions`
 - `3cbac2f docs: reconcile verified Vercel release configuration`
 - `bd33ce2 feat: prepare sanitised portfolio release v2`
+
+The preview-report documentation adds `ea9176f` and `264012f` on the local branch. The latest branch head is recorded below as `264012f`.
 
 The complete outgoing diff was inspected for private telephone values, DOVET internal security reports, detailed unresolved vulnerability reports, private professional documents, credentials, secrets, confidential school/BIZAA records and diagnostic artefacts.
 
