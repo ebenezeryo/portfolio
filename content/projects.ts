@@ -263,9 +263,7 @@ const projectRecords: LegacyProjectRecord[] = [
     ownerConfirmedFutureScope: [
       "The owner describes the intended platform as combining academic intelligence, entrance examination and computer-based assessment capabilities for primary and secondary schools.",
     ],
-    implementationNote: "Repository presence and public demo UI were inspected; production data persistence, school tenancy isolation, authentication controls and every advertised workflow were not independently tested. The repository's README also describes an older Vite/React 18 setup that does not match the current package manifest.",
-    githubUrl: 'https://github.com/ebenezeryo/dovet',
-    liveDemoUrl: 'https://dovetapp.vercel.app/login'
+    implementationNote: "Repository presence and public demo UI were inspected; production data persistence, school tenancy isolation, authentication controls and every advertised workflow were not independently tested. The repository's README also describes an older Vite/React 18 setup that does not match the current package manifest."
   },
   {
     id: 24,

@@ -121,8 +121,8 @@ test("flagship case studies distinguish repository evidence from owner-confirmed
   const assessment = projects.find(({ id }) => id === 24);
 
   assert.equal(dovet.status, "in-development");
-  assert.equal(dovet.githubUrl, "https://github.com/ebenezeryo/dovet");
-  assert.equal(dovet.liveDemoUrl, "https://dovetapp.vercel.app/login");
+  assert.equal(dovet.githubUrl, undefined);
+  assert.equal(dovet.liveDemoUrl, undefined);
   assert.ok(dovet.repositoryFindings.some((item) => /Supabase migrations/.test(item)));
   assert.ok(dovet.ownerConfirmedFutureScope.some((item) => /entrance examination/.test(item)));
   assert.match(dovet.implementationNote, /not independently tested/);

@@ -117,7 +117,8 @@ The public domain `https://ebenezeroluwafemiportfolio.vercel.app/` returns HTTP 
 - Production branch: `main`.
 - Preview environment: all unassigned Git branches.
 - Framework: Next.js App Router.
-- Node runtime: Vercel dashboard uses Node.js 24.x.
+- Node runtime: Vercel dashboard uses Node.js 24.x; local verification used Node.js 22.23.5 because Node 24 is unavailable locally.
+- Release recommendation: align Vercel to Node.js 22.x or validate a preview on dashboard Node 24 before production promotion.
 - Package manager: npm 11.6.2.
 - Build command: `npm run build`.
 - Install command: repository lockfile uses `npm ci`.
