@@ -29,9 +29,7 @@ No private environment file, private key, certificate, private Master CV or API-
 
 ## Runtime version
 
-Local validation ran with Node.js 22.23.5 and npm 11.6.2.
-
-The Vercel deployment is configured for Node.js 24.x. Node.js 24 was not available locally. Align Vercel to Node.js 22.x or complete preview validation under Node 24 before production promotion.
+Local validation passed under Node.js 24.22.3 and npm 11.6.2. The same release also passed under Node.js 22.23.5. This resolves the runtime-compatibility concern for the Vercel Node 24 deployment.
 
 ## Automated test results
 
