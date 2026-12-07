@@ -2,7 +2,8 @@
 
 **Report date:** 2026-12-07
 **Release branch:** `release/portfolio-v2`
-**Actual release commit:** `44859d3def493e3e4d7cb2bc79fdae395d71d335`
+**Final branch head:** `ea9176f4`
+**Actual implementation release commit:** `44859d3def493e3e4d7cb2bc79fdae395d71d335`
 
 ## Outgoing commit verification
 
