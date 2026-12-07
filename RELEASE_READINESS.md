@@ -114,6 +114,8 @@ Before the final implementation commit, the branch contains prior local checkpoi
 
 **Phase 8 status: PREPARED — NO-GO until final production release is explicitly authorized.**
 
+The sanitised release branch is `release/portfolio-v2`, with implementation checkpoint `bd33ce2`. It is not pushed and no pull request has been created.
+
 Implementation validation passes, but the public GitHub remote contains historical phone-like patterns on both `master` and `main`. The sanitised `release/portfolio-v2` branch will be prepared from `origin/main` and must use a pull request. Vercel is confirmed to deploy every commit pushed to `main`; therefore no release push or merge may occur before explicit approval.
 
 Vercel configuration: project `portfolio`, repository `ebenezeryo/portfolio`, production branch `main`, Node.js 24.x, previews for all unassigned Git branches, no deploy hooks, no custom environments, and existing production domain `https://ebenezeroluwafemiportfolio.vercel.app/`. The currently deployed commit is `90d2d7c`.

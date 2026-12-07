@@ -1,8 +1,9 @@
 # Portfolio 2.0 — Phase 8: Production Release Preparation
 
-**Branch:** `feature/portfolio-v2`
+**Development branch:** `feature/portfolio-v2`
+**Release branch:** `release/portfolio-v2`
 **Report date:** 2026-12-06
-**Final local commit:** pending release branch commit
+**Final local implementation commit:** `bd33ce2`
 **Release status:** PREPARED — awaiting privacy/security review and release authorization
 
 ## 1. Final repository state
