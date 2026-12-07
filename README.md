@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Ebenezer Oluwafemi — Professional Portfolio
 
-## Getting Started
+A Next.js portfolio presenting technology and digital-transformation work, professional experience, projects, competencies, credentials, music education and a print-friendly online CV.
 
-First, run the development server:
+## Portfolio features
+
+- Responsive homepage with light and dark themes.
+- Typed central content for professional profile, experience, competencies, projects, education and music.
+- A complete project catalogue with 24 records: the 21 original projects, BIZAA, DOVET and Academic Assessment and Moderation Automation.
+- Explicit featured-project ordering that prioritizes DOVET, BIZAA, assessment automation and the CBT school application.
+- Static project detail pages with optional evidence notes and external references.
+- Public routes for `/about`, `/experience`, `/projects`, `/projects/[slug]`, `/credentials`, `/music`, `/resume` and `/contact`.
+- Print-friendly online CV generated from approved central content; no private Master CV download is exposed.
+- Email-based contact links; no non-functional contact form is presented.
+- Metadata, structured data, sitemap, robots rules, security headers and a GitHub Actions validation workflow.
+
+Professional claims and project descriptions are kept to owner-confirmed information or source evidence. Confidential school, financial, staff and payroll records are not published. DOVET repository observations are distinguished from its broader intended scope.
+
+## Technology
+
+- Next.js 16 App Router
+- React 18
+- TypeScript 5 with strict type checking
+- Tailwind CSS 3
+- ESLint 9 with `eslint-config-next`
+- Node.js 22.23.5 (`.nvmrc`) and npm 11.6.2 (`packageManager`)
+
+## Getting started
+
+Use Node.js 22.23.5 and npm 11.6.2, then install the lockfile-defined dependencies:
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Validation scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+```bash
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npm audit
+npm audit --omit=dev
+```
 
-## Learn More
+`npm test` builds the production application and runs Node.js content-integrity and production smoke tests. The GitHub Actions workflow runs install, lint, type-check, tests/build and a production-dependency audit.
 
-To learn more about Next.js, take a look at the following resources:
+## Project content and review records
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`content/` is the source of truth for public professional and project content. `CONTENT_REVIEW.md` records claims that remain unverified and keeps contested link associations visible for review without exposing them as verified actions. In particular, duplicate Power BI destinations for project IDs 3, 4, 7 and 10 remain suppressed.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Reports
 
-## Deploy on Vercel
+- `PHASE_7_1_REPORT.md` — current final-consolidation findings and validation.
+- `RELEASE_READINESS.md` — current local release status and remaining conditions.
+- `EXTERNAL_LINK_AUDIT.md` — destination-by-destination reachability and verification limitations.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Historical phase reports document their own implementation snapshots; the Phase 7.1 report records the reconciled current state.

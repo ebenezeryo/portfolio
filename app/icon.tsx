@@ -11,19 +11,20 @@ export default function Icon() {
     (
       <div
         style={{
-          fontSize: 20,
-          background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+          fontSize: 14,
+          backgroundColor: '#1D4ED8',
           width: '100%',
           height: '100%',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: 'white',
+          color: '#FFFFFF',
           fontWeight: 'bold',
-          borderRadius: '4px',
+          letterSpacing: '-1px',
+          borderRadius: '3px',
         }}
       >
-        E
+        EO
       </div>
     ),
     {
